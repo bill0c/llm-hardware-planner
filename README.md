@@ -1,5 +1,9 @@
 # llm-hardware-planner
 
+[![Deploy](https://github.com/bill0c/llm-hardware-planner/actions/workflows/deploy.yml/badge.svg)](https://github.com/bill0c/llm-hardware-planner/actions/workflows/deploy.yml)
+
+**[▶ Live demo](https://bill0c.github.io/llm-hardware-planner/)** — interactive dashboard, runs entirely in your browser.
+
 A capacity-planning **calculation engine** for deploying open-source LLMs. Given a
 model, a target GPU, and a workload, it estimates the memory footprint and the
 achievable performance (TTFT + decode throughput), and solves the two questions
