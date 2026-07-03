@@ -1,0 +1,115 @@
+{
+  "_comment": "GPU catalog. tflops values are dense (no 2:1 sparsity) effective peaks; adjust as needed. mem_bandwidth_gb_s = HBM/GDDR bandwidth. price_usd is a rough street/cloud-reference figure and will drift.",
+  "gpus": [
+    {
+      "id": "a100_80g_sxm",
+      "name": "NVIDIA A100 80GB SXM",
+      "vram_gb": 80,
+      "mem_bandwidth_gb_s": 2039,
+      "tflops": { "fp16": 312, "bf16": 312, "fp8": 624, "int8": 624, "int4": 1248 },
+      "tdp_w": 400,
+      "price_usd": 15000,
+      "nvlink": true
+    },
+    {
+      "id": "h100_80g_sxm",
+      "name": "NVIDIA H100 80GB SXM",
+      "vram_gb": 80,
+      "mem_bandwidth_gb_s": 3350,
+      "tflops": { "fp16": 989, "bf16": 989, "fp8": 1979, "int8": 1979, "int4": 3958 },
+      "tdp_w": 700,
+      "price_usd": 30000,
+      "nvlink": true
+    },
+    {
+      "id": "h200_141g_sxm",
+      "name": "NVIDIA H200 141GB SXM",
+      "vram_gb": 141,
+      "mem_bandwidth_gb_s": 4800,
+      "tflops": { "fp16": 989, "bf16": 989, "fp8": 1979, "int8": 1979, "int4": 3958 },
+      "tdp_w": 700,
+      "price_usd": 35000,
+      "nvlink": true
+    },
+    {
+      "id": "l40s_48g",
+      "name": "NVIDIA L40S 48GB",
+      "vram_gb": 48,
+      "mem_bandwidth_gb_s": 864,
+      "tflops": { "fp16": 362, "bf16": 362, "fp8": 733, "int8": 733, "int4": 1466 },
+      "tdp_w": 350,
+      "price_usd": 10000,
+      "nvlink": false
+    },
+    {
+      "id": "rtx4090_24g",
+      "name": "NVIDIA RTX 4090 24GB",
+      "vram_gb": 24,
+      "mem_bandwidth_gb_s": 1008,
+      "tflops": { "fp16": 165, "bf16": 165, "fp8": 330, "int8": 330, "int4": 660 },
+      "tdp_w": 450,
+      "price_usd": 1800,
+      "nvlink": false
+    },
+    {
+      "id": "rtx3090_24g",
+      "name": "NVIDIA RTX 3090 24GB",
+      "vram_gb": 24,
+      "mem_bandwidth_gb_s": 936,
+      "tflops": { "fp16": 71, "bf16": 71, "fp8": 71, "int8": 142, "int4": 284 },
+      "tdp_w": 350,
+      "price_usd": 900,
+      "nvlink": false
+    },
+    {
+      "id": "mi300x_192g",
+      "name": "AMD Instinct MI300X 192GB",
+      "vram_gb": 192,
+      "mem_bandwidth_gb_s": 5300,
+      "tflops": { "fp16": 1307, "bf16": 1307, "fp8": 2614, "int8": 2614, "int4": 5228 },
+      "tdp_w": 750,
+      "price_usd": 20000,
+      "nvlink": true
+    },
+    {
+      "id": "mi325x_256g",
+      "name": "AMD Instinct MI325X 256GB",
+      "vram_gb": 256,
+      "mem_bandwidth_gb_s": 6000,
+      "tflops": { "fp16": 1307, "bf16": 1307, "fp8": 2614, "int8": 2614, "int4": 5228 },
+      "tdp_w": 1000,
+      "price_usd": 25000,
+      "nvlink": true
+    },
+    {
+      "id": "b200_192g_sxm",
+      "name": "NVIDIA B200 192GB SXM",
+      "vram_gb": 192,
+      "mem_bandwidth_gb_s": 8000,
+      "tflops": { "fp16": 2250, "bf16": 2250, "fp8": 4500, "int8": 4500, "int4": 9000 },
+      "tdp_w": 1000,
+      "price_usd": 40000,
+      "nvlink": true
+    },
+    {
+      "id": "gh200_144g",
+      "name": "NVIDIA GH200 144GB (HBM3e)",
+      "vram_gb": 144,
+      "mem_bandwidth_gb_s": 4900,
+      "tflops": { "fp16": 989, "bf16": 989, "fp8": 1979, "int8": 1979, "int4": 3958 },
+      "tdp_w": 1000,
+      "price_usd": 40000,
+      "nvlink": true
+    },
+    {
+      "id": "rtx5090_32g",
+      "name": "NVIDIA RTX 5090 32GB",
+      "vram_gb": 32,
+      "mem_bandwidth_gb_s": 1792,
+      "tflops": { "fp16": 210, "bf16": 210, "fp8": 420, "int8": 420, "int4": 840 },
+      "tdp_w": 575,
+      "price_usd": 2000,
+      "nvlink": false
+    }
+  ]
+}

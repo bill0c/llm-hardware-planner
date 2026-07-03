@@ -1,0 +1,34 @@
+{
+  "_note": "MEASURED anchor points used to calibrate the efficiency knobs (mfu/mbu/tp_efficiency). The seed rows below are ILLUSTRATIVE PLACEHOLDERS in the right ballpark — REPLACE them with your own vLLM/TRT-LLM measurements for real accuracy. Each row: a config plus what you measured. Provide decode_tps_per_user (preferred) or decode_tps_aggregate, and optionally ttft_ms. n_gpus is how many GPUs the measurement ran on.",
+  "_fields": "model, gpu, scenario, n_gpus, weight_quant, kv_quant, context_len, prompt_len, batch_size, decode_tps_per_user?, decode_tps_aggregate?, ttft_ms?, source",
+  "benchmarks": [
+    {
+      "model": "llama31-8b", "gpu": "h100_80g_sxm", "scenario": "serving",
+      "n_gpus": 1, "weight_quant": "fp16", "kv_quant": "fp16",
+      "context_len": 4096, "prompt_len": 1024, "batch_size": 1,
+      "decode_tps_per_user": 145, "ttft_ms": 22,
+      "source": "illustrative placeholder — replace with measured"
+    },
+    {
+      "model": "llama31-70b", "gpu": "h100_80g_sxm", "scenario": "serving",
+      "n_gpus": 4, "weight_quant": "fp16", "kv_quant": "fp16",
+      "context_len": 4096, "prompt_len": 1024, "batch_size": 32,
+      "decode_tps_per_user": 30, "decode_tps_aggregate": 950, "ttft_ms": 180,
+      "source": "illustrative placeholder — replace with measured"
+    },
+    {
+      "model": "llama31-8b", "gpu": "a100_80g_sxm", "scenario": "serving",
+      "n_gpus": 1, "weight_quant": "fp16", "kv_quant": "fp16",
+      "context_len": 8192, "prompt_len": 1024, "batch_size": 16,
+      "decode_tps_aggregate": 1500, "ttft_ms": 95,
+      "source": "illustrative placeholder — replace with measured"
+    },
+    {
+      "model": "llama31-8b", "gpu": "rtx4090_24g", "scenario": "local",
+      "n_gpus": 1, "weight_quant": "int4", "kv_quant": "fp16",
+      "context_len": 4096, "prompt_len": 512, "batch_size": 1,
+      "decode_tps_per_user": 130, "ttft_ms": 55,
+      "source": "illustrative placeholder — replace with measured (llama.cpp/Ollama)"
+    }
+  ]
+}
